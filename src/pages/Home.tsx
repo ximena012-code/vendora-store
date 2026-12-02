@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom'
-import { HERO_IMAGE, PRODUCTS, money } from '../data/products'
+import { PRODUCTS, money } from '../data/products'
 
 export function Home() {
   const featured = PRODUCTS.slice(0, 3)
+  const phoneItems = PRODUCTS.slice(0, 4)
   const spotlight = PRODUCTS[0]
 
   return (
@@ -21,24 +22,44 @@ export function Home() {
           </div>
         </div>
 
-        <div className="hero-stage">
-          <div
-            className="hero-glow"
-            style={{ backgroundImage: `url(${HERO_IMAGE})` }}
-            aria-hidden="true"
-          />
-          <div className="hero-orb hero-orb-a" aria-hidden="true" />
-          <div className="hero-orb hero-orb-b" aria-hidden="true" />
-          <figure className="hero-visual">
-            <img src={HERO_IMAGE} alt="" />
-            <figcaption className="hero-caption">
-              <div>
-                <span className="cat">{spotlight.category}</span>
-                <strong>{spotlight.name}</strong>
+        <div className="hero-stage" aria-hidden="true">
+          <div className="hero-orb hero-orb-a" />
+          <div className="hero-orb hero-orb-b" />
+          <div className="phone">
+            <div className="phone-bezel">
+              <div className="phone-notch" />
+              <div className="phone-screen">
+                <div className="phone-status">
+                  <span>9:41</span>
+                  <span className="phone-brand">Vendora</span>
+                  <span>●●</span>
+                </div>
+                <div className="phone-hero-mini">
+                  <p>Novedades</p>
+                  <strong>Audio & lifestyle</strong>
+                </div>
+                <div className="phone-list">
+                  {phoneItems.map((p) => (
+                    <div key={p.id} className="phone-row">
+                      <div
+                        className="phone-thumb"
+                        style={{ backgroundImage: `url(${p.image})` }}
+                      />
+                      <div>
+                        <strong>{p.name}</strong>
+                        <span>{money(p.price)}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                <div className="phone-tabbar">
+                  <span className="on">Home</span>
+                  <span>Catálogo</span>
+                  <span>Carrito</span>
+                </div>
               </div>
-              <span>{money(spotlight.price)}</span>
-            </figcaption>
-          </figure>
+            </div>
+          </div>
         </div>
       </section>
 

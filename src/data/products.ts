@@ -88,8 +88,5 @@ export const PRODUCTS: Product[] = [
   },
 ]
 
-export const HERO_IMAGE =
-  'https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1400&q=80'
-
 export const money = (n: number) =>
   new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(n)
