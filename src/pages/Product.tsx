@@ -27,7 +27,7 @@ export function Product() {
           <button className="btn primary" onClick={() => { add(product, qty); setOk(true) }}>Agregar al carrito</button>
           <Link className="btn" to="/cart">Ver carrito</Link>
         </div>
-        {ok && <p className="ok">Añadido al carrito.</p>}
+        {ok && <p className="ok pop-in">Añadido al carrito.</p>}
       </div>
     </div>
   )
