@@ -21,16 +21,25 @@ export function Home() {
           </div>
         </div>
 
-        <figure className="hero-visual">
-          <img src={HERO_IMAGE} alt="" />
-          <figcaption className="hero-caption">
-            <div>
-              <span className="cat">{spotlight.category}</span>
-              <strong>{spotlight.name}</strong>
-            </div>
-            <span>{money(spotlight.price)}</span>
-          </figcaption>
-        </figure>
+        <div className="hero-stage">
+          <div
+            className="hero-glow"
+            style={{ backgroundImage: `url(${HERO_IMAGE})` }}
+            aria-hidden="true"
+          />
+          <div className="hero-orb hero-orb-a" aria-hidden="true" />
+          <div className="hero-orb hero-orb-b" aria-hidden="true" />
+          <figure className="hero-visual">
+            <img src={HERO_IMAGE} alt="" />
+            <figcaption className="hero-caption">
+              <div>
+                <span className="cat">{spotlight.category}</span>
+                <strong>{spotlight.name}</strong>
+              </div>
+              <span>{money(spotlight.price)}</span>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
       <section>
