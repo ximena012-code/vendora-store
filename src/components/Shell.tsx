@@ -7,16 +7,16 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className="shell">
       <header className="topbar">
-        <Link to="/" className="brand">Vendora</Link>
+        <Link to="/" className="brand">Vendo<span>ra</span></Link>
         <nav>
           <NavLink to="/catalog">Catálogo</NavLink>
-          <NavLink to="/cart">Carrito ({count})</NavLink>
+          <NavLink to="/cart">Carrito · {count}</NavLink>
         </nav>
       </header>
       <main>{children}</main>
       <footer className="foot">
-        <span>Vendora · Frontend portfolio</span>
-        <a href="https://github.com/ximena012-code" target="_blank" rel="noreferrer">GitHub</a>
+        <span>Vendora · Frontend portfolio by Ximena</span>
+        <a href="https://github.com/ximena012-code/vendora-store" target="_blank" rel="noreferrer">Código en GitHub</a>
       </footer>
     </div>
   )

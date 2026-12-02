@@ -8,21 +8,18 @@ export function Home() {
       <section className="hero">
         <div>
           <p className="eyebrow">Tech lifestyle store</p>
-          <h1>Productos claros.<br/>Checkout sin fricción.</h1>
-          <p className="lead">Demo de e-commerce frontend con catálogo, detalle, carrito persistente y checkout tipado.</p>
+          <h1>Compra rápida.<br />Diseño que se siente premium.</h1>
+          <p className="lead">
+            E-commerce frontend con catálogo, detalle, carrito persistente y checkout tipado.
+            Hecho para lucir en portafolio y defenderse en entrevista.
+          </p>
           <div className="actions">
-            <Link className="btn primary" to="/catalog">Ver catálogo</Link>
-            <Link className="btn" to="/cart">Ir al carrito</Link>
+            <Link className="btn primary" to="/catalog">Explorar catálogo</Link>
+            <Link className="btn" to="/cart">Ver carrito</Link>
           </div>
         </div>
-        <div className="hero-panel">
-          <strong>Entregables del proyecto</strong>
-          <ul>
-            <li>React Router multi-page</li>
-            <li>Context API + localStorage</li>
-            <li>TypeScript estricto</li>
-            <li>UI responsive lista para demo</li>
-          </ul>
+        <div className="hero-visual" aria-hidden="true">
+          <div className="hero-badge">React · TypeScript · Router</div>
         </div>
       </section>
 
@@ -32,9 +29,11 @@ export function Home() {
           <Link to="/catalog">Ver todos</Link>
         </div>
         <div className="grid">
-          {featured.map(p => (
+          {featured.map((p) => (
             <Link key={p.id} to={`/product/${p.id}`} className="product-card">
-              <div className="swatch" style={{ background: p.color }} />
+              <div className="swatch" style={{ background: p.color }}>
+                {p.tag ? <em>{p.tag}</em> : null}
+              </div>
               <div className="meta">
                 <span className="cat">{p.category}</span>
                 <h3>{p.name}</h3>
