@@ -19,6 +19,21 @@ export function Home() {
           </div>
         </div>
         <div className="hero-visual" aria-hidden="true">
+          <img
+            className="hero-photo hero-photo-main"
+            src={PRODUCTS[0].image}
+            alt=""
+          />
+          <img
+            className="hero-photo hero-photo-side"
+            src={PRODUCTS[1].image}
+            alt=""
+          />
+          <img
+            className="hero-photo hero-photo-float"
+            src={PRODUCTS[3].image}
+            alt=""
+          />
           <div className="hero-badge">React · TypeScript · Router</div>
         </div>
       </section>
