@@ -16,7 +16,7 @@ export function Product() {
 
   return (
     <div className="page product">
-      <div className="swatch xl" style={{ background: product.color }} />
+      <div className="swatch xl" style={{ backgroundImage: `url(${product.image})` }} role="img" aria-label={product.name} />
       <div>
         <p className="cat">{product.category} · ★ {product.rating}</p>
         <h1>{product.name}</h1>

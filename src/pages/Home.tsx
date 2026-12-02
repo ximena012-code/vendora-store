@@ -31,7 +31,7 @@ export function Home() {
         <div className="grid">
           {featured.map((p) => (
             <Link key={p.id} to={`/product/${p.id}`} className="product-card">
-              <div className="swatch" style={{ background: p.color }}>
+              <div className="swatch" style={{ backgroundImage: `url(${p.image})` }}>
                 {p.tag ? <em>{p.tag}</em> : null}
               </div>
               <div className="meta">

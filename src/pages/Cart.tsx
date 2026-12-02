@@ -19,7 +19,7 @@ export function Cart() {
       <div className="cart-list">
         {items.map(i => (
           <article key={i.id} className="cart-row">
-            <div className="swatch sm" style={{ background: i.color }} />
+            <div className="swatch sm" style={{ backgroundImage: `url(${i.image})` }} />
             <div>
               <h3>{i.name}</h3>
               <p>{money(i.price)}</p>

@@ -14,7 +14,7 @@ type CartCtx = {
 }
 
 const Ctx = createContext<CartCtx | null>(null)
-const KEY = 'vendora-cart-v1'
+const KEY = 'vendora-cart-v2'
 
 export function CartProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<CartItem[]>(() => {

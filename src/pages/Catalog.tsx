@@ -32,7 +32,7 @@ export function Catalog() {
       <div className="grid">
         {list.map(p => (
           <Link key={p.id} to={`/product/${p.id}`} className="product-card">
-            <div className="swatch" style={{ background: p.color }}>{p.tag && <em>{p.tag}</em>}</div>
+            <div className="swatch" style={{ backgroundImage: `url(${p.image})` }}>{p.tag && <em>{p.tag}</em>}</div>
             <div className="meta">
               <span className="cat">{p.category}</span>
               <h3>{p.name}</h3>
